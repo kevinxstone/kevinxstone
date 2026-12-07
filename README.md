@@ -53,6 +53,18 @@ Day to day, I build and run a multi-tenant voice AI platform for small businesse
 Small, complete projects, each built to answer one question and show the numbers behind the
 answer.
 
+**[hex-nyc-311-analysis](https://github.com/kevinxstone/hex-nyc-311-analysis)**: NYC 311,
+the city's non-emergency line, across 2025: when requests come in, what they are about, and
+how fast each agency closes them. I build agents that answer inbound calls, so I wanted to
+look at the largest public record of inbound requests I could find. It works from a
+deterministic 10% sample (365,715 of about 3.66 million requests), with pandas for cleaning,
+one SQL query per question and matplotlib for the charts, and is written to import into Hex.
+The findings: response time depends almost entirely on which agency gets the request (police
+requests close in about an hour, helicopter noise complaints take most of a year), heat
+complaints follow the heating season, and residential noise comes in Bronx-heavy bursts each
+winter that look like repeat reports from a limited area rather than a citywide change.
+*Python, pandas, SQL (DuckDB, Hex), matplotlib.*
+
 **[n8n-voice-receptionist](https://github.com/kevinxstone/n8n-voice-receptionist)**: a voice
 receptionist for a made-up bike shop, with its tools running on self-hosted n8n in queue
 mode. The voice agent is deliberately simple. The point is operating the n8n side:
